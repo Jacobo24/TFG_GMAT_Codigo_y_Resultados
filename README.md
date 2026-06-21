@@ -108,5 +108,5 @@ python -u -m experiments.make_figures
   procesos se controla con `--n_jobs` en los scripts que lo admiten.
 - **Tiempos:** regenerar solo las figuras es inmediato; relanzar los Monte Carlo
   "reales" (Figuras 5 y 6) es lo más costoso.
-- Este paquete **no** incluye los archivos de log (`.log`) de las ejecuciones:
-  solo el código y los resultados (CSV y figuras).
+- Este paquete **no** incluye los archivos de log (`.log`) de las ejecuciones, ni el .gitignore, ni los requisitos de instalación (`requirements.txt`). Contiene:
+  solo el readme, el código y los resultados (CSV y figuras).
