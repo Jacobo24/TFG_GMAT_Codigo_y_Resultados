@@ -17,6 +17,7 @@ the manuscript (PDF).
 - **Python 3.10** or higher.
 - Packages: `numpy`, `pandas`, `matplotlib`, `networkx`, `joblib`.
 
+<<<<<<< HEAD
 Recommended (isolated environment):
 
 ```bash
@@ -27,6 +28,9 @@ pip install -r requirements.txt
 ```
 
 Or install the packages directly:
+=======
+Quick install:
+>>>>>>> 0edfe408c1688b8e1a7a02d82cd6ecd1c179a7bd
 
 ```bash
 pip install numpy pandas matplotlib networkx joblib
@@ -39,8 +43,11 @@ pip install numpy pandas matplotlib networkx joblib
 ```
 TFG/
 ├── README.md                  ← this file
+<<<<<<< HEAD
 ├── requirements.txt           ← Python dependencies (pip install -r)
 ├── .gitignore                 ← excludes .venv/, caches and logs
+=======
+>>>>>>> 0edfe408c1688b8e1a7a02d82cd6ecd1c179a7bd
 ├── main.py                    ← main η_s × δ_π sweep (data for Figures 2, 3 and 4)
 ├── src/                       ← package with the model
 │   ├── config.py              ← ModelConfig: all the model parameters
@@ -122,7 +129,13 @@ python -u -m experiments.make_figures
   is controlled with `--n_jobs` in the scripts that support it.
 - **Timings:** regenerating only the figures is immediate; rerunning the "real" Monte
   Carlo experiments (Figures 5 and 6) is the most costly part.
+<<<<<<< HEAD
 - This package does **not** include the virtual environment (`.venv/`) or the
   execution log files (`.log`); both are regenerated locally and are kept out of the
   repository by `.gitignore`. To set up the environment, create a virtual environment
   and install from `requirements.txt` (see *Requirements*).
+=======
+- This package does **not** include the execution log files (`.log`), the `.gitignore`,
+  or the install requirements (`requirements.txt`). It contains only the readme, the
+  code and the results (CSV files and figures).
+>>>>>>> 0edfe408c1688b8e1a7a02d82cd6ecd1c179a7bd
