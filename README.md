@@ -1,6 +1,5 @@
-# Final Degree Project (TFG) — Bachelor's Degree in Mathematical Engineering (UAX)
+# **Cooperation and coordination in heterogeneous populations: an approach from classical games**
 
-**Cooperation and coordination in heterogeneous populations: an approach from classical games**
 Author: Jacobo Calviño García
 
 This repository contains the **code** and the **results** of the TFG. It implements a
