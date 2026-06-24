@@ -1,4 +1,4 @@
-# **Cooperation and coordination in heterogeneous populations: an approach from classical games**
+# **Cooperation in multilevel populations: why coupling between communities is not enough**
 
 Author: Jacobo Calviño García
 
