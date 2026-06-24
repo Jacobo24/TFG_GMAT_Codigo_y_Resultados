@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "Cooperación y coordinación en poblaciones heterogéneas: un enfoque desde juegos clásicos (código y resultados)"
+abstract: >-
+  Código y resultados de un modelo multinivel de cooperación basado en teoría de
+  juegos evolutiva: individuos que juegan un dilema del prisionero débil dentro de
+  comunidades (redes small-world) que interactúan como nodos de una meta-red,
+  estudiado mediante simulación de Monte Carlo.
+type: software
+authors:
+  - family-names: "Calviño García"
+    given-names: "Jacobo"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # <- añade tu ORCID si lo tienes
+license: MIT
+repository-code: "https://github.com/Jacobo24/Codigo_Resultados"
+keywords:
+  - cooperation
+  - evolutionary game theory
+  - prisoner's dilemma
+  - complex networks
+  - Monte Carlo simulation
+  - multilevel model
+version: "1.0.0"          # <- debe coincidir con el tag de la release (p. ej. v1.0.0)
+date-released: "2026-06-24"  # <- ajusta a la fecha real de la release
