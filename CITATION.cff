@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using these metadata."
-title: "Cooperación y coordinación en poblaciones heterogéneas: un enfoque desde juegos clásicos (código y resultados)"
+title: "Cooperation in multilevel populations: why coupling between communities is not enoughs (código y resultados)"
 abstract: >-
   Código y resultados de un modelo multinivel de cooperación basado en teoría de
   juegos evolutiva: individuos que juegan un dilema del prisionero débil dentro de
