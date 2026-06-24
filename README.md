@@ -2,7 +2,7 @@
 
 Author: Jacobo Calviño García
 
-This repository contains the **code** and the **results** of the TFG. It implements a
+This repository contains the **code** and the **results** of the study. It implements a
 multilevel model of cooperation based on evolutionary game theory: individuals playing
 a weak prisoner's dilemma within communities (*small-world* networks), and communities
 interacting with one another as nodes of a meta-network. The study is carried out
